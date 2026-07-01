@@ -1,0 +1,1 @@
+O Price Monitor é uma aplicação Python que faz scraping de preços de produtos em sites de e-commerce, armazena o histórico em banco de dados SQLite e gera alertas quando o preço atinge o valor desejado.
